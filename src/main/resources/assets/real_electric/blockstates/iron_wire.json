@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hot=false": {
+      "model": "real_electric:block/iron_wire"
+    },
+    "hot=true": {
+      "model": "real_electric:block/iron_wire_hot"
+    }
+  }
+}

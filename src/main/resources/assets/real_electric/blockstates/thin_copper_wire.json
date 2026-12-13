@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hot=false": {
+      "model": "real_electric:block/thin_copper_wire"
+    },
+    "hot=true": {
+      "model": "real_electric:block/thin_copper_wire_hot"
+    }
+  }
+}

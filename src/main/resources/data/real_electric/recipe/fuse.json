@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    },
+    {
+      "item": "real_electric:thin_copper_wire"
+    }
+  ],
+  "result": {
+    "id": "real_electric:fuse",
+    "count": 1
+  }
+}

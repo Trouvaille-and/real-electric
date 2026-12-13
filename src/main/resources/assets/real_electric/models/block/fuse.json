@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/white_stained_glass",
+    "east": "minecraft:block/white_stained_glass",
+    "west": "minecraft:block/white_stained_glass",
+    "up": "minecraft:block/white_stained_glass",
+    "down": "minecraft:block/white_stained_glass",
+    "north": "minecraft:block/copper_block",
+    "south": "minecraft:block/iron_block"
+  }
+}

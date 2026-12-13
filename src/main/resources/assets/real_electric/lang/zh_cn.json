@@ -1,0 +1,17 @@
+{
+  "block.real_electric.copper_wire": "铜导线",
+  "block.real_electric.thin_copper_wire": "细铜线",
+  "block.real_electric.iron_wire": "铁导线",
+  "block.real_electric.hand_crank": "手摇发电机",
+  "block.real_electric.switch": "开关",
+  "block.real_electric.bulb": "白炽灯",
+  "block.real_electric.resistor": "可调电阻器",
+  "block.real_electric.fuse": "5 A 保险丝",
+  "item.real_electric.voltmeter": "万用表",
+  "item.real_electric.burnt_wire": "烧焦的导线",
+  "real_electric.open": "开关断开",
+  "real_electric.closed": "开关闭合",
+  "real_electric.ohms": "电阻 %s Ω",
+  "real_electric.crank": "空载电压 %s V",
+  "real_electric.reading": "%s V · %s A · %s W"
+}

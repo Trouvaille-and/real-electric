@@ -1,0 +1,17 @@
+{
+  "block.real_electric.copper_wire": "Copper Wire",
+  "block.real_electric.thin_copper_wire": "Thin Copper Wire",
+  "block.real_electric.iron_wire": "Iron Wire",
+  "block.real_electric.hand_crank": "Hand-Crank Generator",
+  "block.real_electric.switch": "Switch",
+  "block.real_electric.bulb": "Incandescent Bulb",
+  "block.real_electric.resistor": "Adjustable Resistor",
+  "block.real_electric.fuse": "5 A Fuse",
+  "item.real_electric.voltmeter": "Multimeter",
+  "item.real_electric.burnt_wire": "Burnt Wire",
+  "real_electric.open": "Switch open",
+  "real_electric.closed": "Switch closed",
+  "real_electric.ohms": "Resistance %s Ω",
+  "real_electric.crank": "Open-circuit output %s V",
+  "real_electric.reading": "%s V · %s A · %s W"
+}

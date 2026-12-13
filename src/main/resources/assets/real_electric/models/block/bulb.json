@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/redstone_lamp",
+    "east": "minecraft:block/redstone_lamp",
+    "west": "minecraft:block/redstone_lamp",
+    "up": "minecraft:block/redstone_lamp",
+    "down": "minecraft:block/redstone_lamp",
+    "north": "minecraft:block/copper_block",
+    "south": "minecraft:block/iron_block"
+  }
+}

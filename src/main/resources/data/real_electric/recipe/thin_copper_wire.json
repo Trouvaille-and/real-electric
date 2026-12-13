@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "real_electric:copper_wire"
+    }
+  ],
+  "result": {
+    "id": "real_electric:thin_copper_wire",
+    "count": 4
+  }
+}

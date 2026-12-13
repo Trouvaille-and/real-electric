@@ -1,0 +1,484 @@
+{
+  "variants": {
+    "facing=north,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=north,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 0
+    },
+    "facing=east,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=east,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 90
+    },
+    "facing=south,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=south,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 180
+    },
+    "facing=west,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=west,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 0,
+      "y": 270
+    },
+    "facing=up,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=up,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 270,
+      "y": 0
+    },
+    "facing=down,output=0": {
+      "model": "real_electric:block/bulb",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=1": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=2": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=3": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=4": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=5": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=6": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=7": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=8": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=9": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=10": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=11": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=12": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=13": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=14": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    },
+    "facing=down,output=15": {
+      "model": "real_electric:block/bulb_lit",
+      "x": 90,
+      "y": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "real_electric:block/fuse",
+      "x": 0,
+      "y": 0
+    },
+    "facing=east": {
+      "model": "real_electric:block/fuse",
+      "x": 0,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "real_electric:block/fuse",
+      "x": 0,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "real_electric:block/fuse",
+      "x": 0,
+      "y": 270
+    },
+    "facing=up": {
+      "model": "real_electric:block/fuse",
+      "x": 270,
+      "y": 0
+    },
+    "facing=down": {
+      "model": "real_electric:block/fuse",
+      "x": 90,
+      "y": 0
+    }
+  }
+}
