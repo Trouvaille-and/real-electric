@@ -5,6 +5,7 @@ license="All Rights Reserved"
 modId="real_electric"
 version="0.1.0"
 displayName="REAL · 电路与电能"
+logoFile="real-icon.png"
 description="直流电路、压降、量测与短路保护"
 [[dependencies.real_electric]]
 modId="neoforge"

@@ -15,6 +15,9 @@ import net.minecraft.server.level.ServerLevel;
 @Mod(RealElectric.ID)
 public final class RealElectric {
     public static final String ID = "real_electric";
+    private static volatile boolean managed;
+    public static void setManaged(boolean enabled) { managed = enabled; }
+    public static void tickManaged(ServerLevel level) { PowerGrid.tick(level); }
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
 
@@ -35,7 +38,7 @@ public final class RealElectric {
             if (event.getTabKey() == CreativeModeTabs.REDSTONE_BLOCKS) ITEMS.getEntries().forEach(item -> event.accept(item.get()));
         });
         NeoForge.EVENT_BUS.addListener((LevelTickEvent.Post event) -> {
-            if (event.getLevel() instanceof ServerLevel level && level.getGameTime() % 5 == 0) PowerGrid.tick(level);
+            if (!managed && event.getLevel() instanceof ServerLevel level && level.getGameTime() % 5 == 0) tickManaged(level);
         });
     }
 
